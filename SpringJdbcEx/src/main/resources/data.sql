@@ -1,0 +1,3 @@
+--insert into Student(rollno,name,marks) values(101,'Mahantesh',85);
+--insert into Student(rollno,name,marks) values(102,'Ramesh',90);
+--insert into Student(rollno,name,marks) values(103,'Amol',95);
